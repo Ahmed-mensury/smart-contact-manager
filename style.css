@@ -1,0 +1,268 @@
+/* =======================================
+   HEADER / NAVIGATION STYLES
+======================================= */
+
+/* Header container - positioned at top of page */
+header {
+  width: 100%;                    /* Full width of the viewport */
+  padding: 12px 25px;             /* Vertical and horizontal padding */
+  display: flex;                  /* Enable flexbox layout */
+  justify-content: flex-end;      /* Align content to the right */
+  align-items: center;            /* Vertically center items */
+  position: absolute;             /* Position relative to viewport */
+  top: 0;                         /* Stick to top of page */
+  left: 0;                        /* Stick to left edge */
+  background: rgba(0, 0, 0, 0.25); /* Semi-transparent black background */
+  backdrop-filter: blur(10px);    /* Glass morphism effect */
+  z-index: 100;                   /* Ensure header stays above other content */
+}
+
+/* Navigation menu list */
+header nav ul {
+  display: flex;                  /* Horizontal layout for menu items */
+  gap: 10px;                      /* Space between menu items */
+  list-style: none;               /* Remove default bullet points */
+}
+
+/* Navigation links styling */
+header nav a {
+  text-decoration: none;          /* Remove underline from links */
+  color: #fff;                    /* White text color */
+  font-weight: 500;               /* Medium font weight */
+  padding: 8px 14px;              /* Internal spacing for clickable area */
+  border-radius: 20px;            /* Rounded corners (pill shape) */
+  transition: all 0.3s ease;      /* Smooth hover animations */
+  font-size: 0.95rem;             /* Slightly smaller font size */
+}
+
+/* =======================================
+   AUTHENTICATION / FORM PAGES
+======================================= */
+
+/* Full-page styling for authentication pages */
+body.page-auth {
+  display: flex;                  /* Center content using flexbox */
+  justify-content: center;        /* Horizontal centering */
+  align-items: center;            /* Vertical centering */
+  min-height: 100vh;              /* Full viewport height */
+  background: linear-gradient(135deg, #667eea, #764ba2); /* Purple gradient */
+  background-size: 400% 400%;     /* Enable gradient animation */
+  animation: gradientBG 18s ease infinite; /* Animated background */
+  padding: 20px;                  /* Prevent content from touching edges */
+}
+
+/* Container for authentication forms */
+.form-container {
+  max-width: 420px;               /* Maximum width for form */
+  width: 100%;                    /* Responsive width */
+  margin: auto;                   /* Center horizontally */
+  background: rgba(255, 255, 255, 0.08); /* Semi-transparent white */
+  padding: 35px 25px;             /* Internal spacing */
+  border-radius: 16px;            /* Rounded corners */
+  backdrop-filter: blur(10px);    /* Glass morphism effect */
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25); /* Depth shadow */
+  text-align: center;             /* Center text content */
+  animation: fadeIn 0.8s ease forwards; /* Entry animation */
+}
+
+/* Form heading styling */
+.form-container h2 {
+  font-size: 2rem;                /* Large heading size */
+  margin-bottom: 20px;            /* Space below heading */
+  background: linear-gradient(to right, #fdbb2d, #ffffff); /* Gradient text */
+  -webkit-background-clip: text;  /* Clip background to text (Webkit) */
+  background-clip: text;          /* Clip background to text */
+  -webkit-text-fill-color: transparent; /* Transparent text (Webkit) */
+}
+
+/* Individual form field container */
+.form-group {
+  margin-bottom: 15px;            /* Space between form fields */
+  text-align: left;               /* Align labels and inputs to left */
+}
+
+/* Form label styling */
+.form-group label {
+  font-size: 0.9rem;              /* Smaller label text */
+  margin-bottom: 6px;             /* Space between label and input */
+  display: block;                 /* Make label take full width */
+  color: #eee;                    /* Light gray color for better contrast */
+}
+
+/* Form input fields styling */
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;                    /* Full width of container */
+  padding: 12px;                  /* Comfortable internal spacing */
+  border: none;                   /* Remove default borders */
+  border-radius: 10px;            /* Rounded corners */
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  font-size: 15px;                /* Readable font size */
+  color: #222;                    /* Dark text for contrast */
+  transition: all 0.3s ease;      /* Smooth focus animations */
+}
+
+/* Focus state for form inputs */
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;                  /* Remove default browser outline */
+  background: #fff;               /* Solid white background */
+  box-shadow: 0 0 8px #fdbb2d;    /* Golden glow effect */
+}
+
+/* =======================================
+   BUTTON STYLES
+======================================= */
+
+/* Base button styling */
+.form-actions button,
+.form-actions .btn {
+  width: 100%;                    /* Full width buttons */
+  padding: 12px;                  /* Comfortable clickable area */
+  border: none;                   /* Remove default borders */
+  border-radius: 12px;            /* Rounded corners */
+  font-weight: 600;               /* Bold button text */
+  margin-top: 12px;               /* Space above button */
+  cursor: pointer;                /* Pointer cursor on hover */
+  transition: all 0.3s ease;      /* Smooth hover animations */
+  font-size: 1rem;                /* Standard font size */
+}
+
+/* Primary button (Submit buttons) */
+.form-actions .btn-primary,
+.form-actions button[type="submit"] {
+  background: linear-gradient(45deg, #fdbb2d, #b21f1f); /* Orange-red gradient */
+  color: white;                   /* White text for contrast */
+}
+
+/* Primary button hover effects */
+.form-actions .btn-primary:hover,
+.form-actions button[type="submit"]:hover {
+  transform: translateY(-3px);    /* Lift button on hover */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3); /* Enhanced shadow */
+}
+
+/* Secondary button styling */
+.form-actions .btn-secondary {
+  background: rgba(255, 255, 255, 0.15); /* Transparent white */
+  border: 2px solid rgba(255,255,255,0.25); /* Light border */
+  color: #fff;                    /* White text */
+}
+
+/* Secondary button hover effects */
+.form-actions .btn-secondary:hover {
+  background: rgba(255,255,255,0.3); /* Lighten background on hover */
+}
+
+/* =======================================
+   ANIMATIONS
+======================================= */
+
+/* Fade-in animation for page elements */
+@keyframes fadeIn {
+  from { 
+    opacity: 0;                   /* Start invisible */
+    transform: translateY(20px);  /* Start 20px lower */
+  }
+  to { 
+    opacity: 1;                   /* End fully visible */
+    transform: translateY(0);     /* End at normal position */
+  }
+}
+
+/* =======================================
+   FEATURE CARD STYLES
+======================================= */
+
+/* Container for feature cards */
+.feature-card {
+  padding: 25px;                  /* Internal spacing */
+  margin: 25px;                   /* External spacing */
+}
+
+/* =======================================
+   CONTACT SECTION STYLES
+======================================= */
+
+/* Main contact section container */
+.contact-section {
+  text-align: center;             /* Center align content */
+  padding: 50px 20px;             /* Vertical and horizontal spacing */
+}
+
+/* Container for contact information items */
+.contact-info {
+  display: flex;                  /* Horizontal layout */
+  justify-content: center;        /* Center items horizontally */
+  gap: 40px;                      /* Space between contact items */
+  flex-wrap: wrap;                /* Allow wrapping on small screens */
+  margin-top: 20px;               /* Space above contact info */
+}
+
+/* Individual contact item styling */
+.contact-item {
+  display: flex;                  /* Horizontal layout for icon and text */
+  align-items: center;            /* Vertically center content */
+  gap: 12px;                      /* Space between icon and text */
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent background */
+  padding: 15px 20px;             /* Internal spacing */
+  border-radius: 12px;            /* Rounded corners */
+}
+
+/* Contact icon styling */
+.contact-icon {
+  font-size: 22px;                /* Icon size */
+  color: #fdbb2d;                 /* Golden accent color */
+}
+
+/* =======================================
+   WELCOME SECTION STYLES
+======================================= */
+
+/* Main content section styling */
+section {
+  padding-top: 100px;             /* Push content below fixed header */
+  text-align: center;             /* Center align text */
+}
+
+/* Section heading styling */
+section h1 {
+  font-size: 2.5rem;              /* Large heading size */
+  margin-bottom: 15px;            /* Space below heading */
+  color: #fff;                    /* White text for contrast */
+}
+
+/* Section paragraph styling */
+section p {
+  font-size: 1.2rem;              /* Slightly larger paragraph text */
+  color: #eee;                    /* Light gray for readability */
+}
+
+/* =======================================
+   CONTACT LIST PAGE SPECIFIC STYLES
+======================================= */
+
+/* Wider form container for contact list page */
+.contact-list-page .form-container {
+  max-width: 90%;                 /* Use most of screen width */
+  width: 100%;                    /* Full available width */
+}
+
+/* Table styling for contact data */
+.contact-list-page .data-table {
+  width: 100%;                    /* Full container width */
+  border-collapse: collapse;      /* Remove space between borders */
+  table-layout: fixed;            /* Consistent column widths */
+}
+
+/* Table header and cell styling */
+.contact-list-page .data-table th,
+.contact-list-page .data-table td {
+  padding: 10px;                  /* Internal cell spacing */
+  text-align: left;               /* Left-align table content */
+  word-wrap: break-word;          /* Allow long words to break */
+  white-space: normal;            /* Normal text wrapping */
+  font-size: 14px;                /* Smaller font for table data */
+}
